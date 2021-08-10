@@ -1,7 +1,7 @@
 Something close to...
 
     {
-      "version": "bbb1"
+      "version": "bbb1",
       "questions": [
         {
           "questionText": "To be or not to be?",
