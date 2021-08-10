@@ -9,7 +9,7 @@ Something close to...
           "answers": [
             {
               "text": "True answer option text./n May be multine",
-              "truth": 0
+              "truth": 1
                     },
             {
               "text": "False answer option text.",
